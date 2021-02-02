@@ -7,7 +7,7 @@ LINK TO VIDEO RECORDING
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3e58b064-0a8c-42f9-bdc8-acc30056377e
 
 WHAT I LEARNED IN THIS ICP
-Firstly i learned some few libraries like spacy, neuracorel and how their versions can actually impact the success of your codes. secondly i learned alot about lemmatization,POS tagger, NER ,co-reference resolution and Parsing as these are very important NLP tasks. I did not only learn the theory but was able to perfome some hands on training with these tasks which came in very handy.
+Firstly i learned some few libraries like spacy, neuralcoref,'en_core_web_sm', wordnet and how their versions can actually impact the success of your codes. secondly i learned alot about lemmatization,POS tagger, NER ,co-reference resolution and Parsing as these are very important NLP tasks. I did not only learn the theory but was able to perfome some hands on training with these tasks which came in very handy.
 
 ICP DESCRIBTION OF THE TASKS I PERFORMED
 
