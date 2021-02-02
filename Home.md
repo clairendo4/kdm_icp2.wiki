@@ -1,3 +1,8 @@
+LINK TO SCREENSHOTS FROM CODE AS WELL AS GITHUB REPOSITORY SCREENSHOT
+
+![](https://github.com/clairendo4/kdm_icp2/tree/main/ICP2_SCREENSHOTS)
+
+
 LINK TO VIDEO RECORDING
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3e58b064-0a8c-42f9-bdc8-acc30056377e
 
